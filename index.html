@@ -34,10 +34,12 @@
 
     <header class="site-header">
       <nav class="nav wrap" aria-label="Navigasi utama">
-        <a class="brand" href="index.html" aria-label="Sakhi, kembali ke Beranda">
-          <img class="brand-mark" src="favicon.svg?v=2" alt="" aria-hidden="true" />
-          <span class="brand-name">Sakhi<span>.</span></span>
-        </a>
+        <div class="brand">
+          <button class="brand-photo-button" type="button" data-open-profile-photo aria-haspopup="dialog" aria-label="Buka foto profil Sakhi">
+            <img class="brand-mark" src="favicon.svg?v=2" alt="" aria-hidden="true" />
+          </button>
+          <a class="brand-name" href="index.html">Sakhi<span>.</span></a>
+        </div>
 
         <button
           class="menu-toggle"
@@ -53,6 +55,21 @@
         <div class="nav-links" id="nav-links">
           <a href="index.html" aria-current="page">Beranda</a>
           <a href="proyek.html">Proyek</a>
+          <details class="profile-menu">
+            <summary>Profil <span aria-hidden="true">⌄</span></summary>
+            <div class="profile-menu-panel">
+              <div class="profile-menu-heading">
+                <img class="profile-menu-avatar" src="favicon.svg?v=2" alt="" />
+                <div>
+                  <strong>Sakhi Alvin Syaputra</strong>
+                  <span>Mahasiswa Informatika</span>
+                </div>
+              </div>
+              <p>Web Developer Pemula yang berfokus pada frontend dan desain antarmuka.</p>
+              <a href="index.html#tentang">Tentang dan keahlian <span aria-hidden="true">↗</span></a>
+              <a href="kontak.html">Hubungi saya <span aria-hidden="true">↗</span></a>
+            </div>
+          </details>
           <a class="nav-contact" href="kontak.html">Kontak <span aria-hidden="true">↗</span></a>
         </div>
       </nav>
@@ -208,6 +225,12 @@
         </div>
       </section>
     </main>
+
+    <dialog class="profile-photo-dialog" id="profile-photo-dialog" aria-labelledby="profile-photo-title">
+      <button class="dialog-close" type="button" data-close-profile-photo aria-label="Tutup foto profil">×</button>
+      <img src="favicon.svg?v=2" alt="Foto profil Sakhi Alvin Syaputra" />
+      <p id="profile-photo-title">Sakhi Alvin Syaputra</p>
+    </dialog>
 
     <footer class="site-footer wrap">
       <a class="footer-brand" href="index.html">Sakhi Alvin Syaputra <span>© <span id="year"></span></span></a>

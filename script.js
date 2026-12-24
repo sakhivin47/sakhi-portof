@@ -47,3 +47,47 @@ if (menuToggle && navLinks) {
   });
 }
 
+const profilePhotoDialog = document.querySelector("#profile-photo-dialog");
+const profilePhotoOpeners = [...document.querySelectorAll("[data-open-profile-photo]")];
+const profilePhotoClose = document.querySelector("[data-close-profile-photo]");
+let lastProfilePhotoOpener = null;
+
+if (profilePhotoDialog) {
+  profilePhotoOpeners.forEach((button) => {
+    button.addEventListener("click", () => {
+      lastProfilePhotoOpener = button;
+      profilePhotoDialog.showModal();
+    });
+  });
+
+  profilePhotoClose?.addEventListener("click", () => profilePhotoDialog.close());
+
+  profilePhotoDialog.addEventListener("click", (event) => {
+    if (event.target === profilePhotoDialog) {
+      profilePhotoDialog.close();
+    }
+  });
+
+  profilePhotoDialog.addEventListener("close", () => {
+    lastProfilePhotoOpener?.focus();
+  });
+}
+
+const profileMenus = [...document.querySelectorAll(".profile-menu")];
+
+document.addEventListener("click", (event) => {
+  profileMenus.forEach((menu) => {
+    if (menu.open && !menu.contains(event.target)) {
+      menu.open = false;
+    }
+  });
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    profileMenus.forEach((menu) => {
+      menu.open = false;
+    });
+  }
+});
+
