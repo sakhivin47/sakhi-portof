@@ -396,8 +396,11 @@ h2 {
 
 .profile-photo-dialog {
   position: fixed;
+  z-index: 1000;
   width: min(90vw, 420px);
   max-width: 90vw;
+  inset: 0;
+  margin: auto;
   padding: 25px 22px 20px;
   overflow: visible;
   border: 1px solid var(--line);
@@ -407,7 +410,11 @@ h2 {
   text-align: center;
 }
 
-.profile-photo-dialog::backdrop {
+.profile-photo-dialog[open]::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: "";
   background: rgba(5, 9, 12, 0.78);
   backdrop-filter: blur(7px);
 }
@@ -1467,3 +1474,4 @@ h2 {
     animation-iteration-count: 1 !important;
   }
 }
+
