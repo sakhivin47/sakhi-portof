@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Sakhi Alvin Syaputra, mahasiswa Informatika dan Web Developer Pemula. Fokus pada frontend dan desain antarmuka."
+    />
+    <meta name="theme-color" content="#10151a" />
+    <title>Sakhi Alvin Syaputra — Web Developer Pemula</title>
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sakhi Alvin Syaputra — Portofolio" />
+    <meta property="og:title" content="Sakhi Alvin Syaputra — Web Developer Pemula" />
+    <meta
+      property="og:description"
+      content="Mahasiswa Informatika yang berfokus pada frontend, desain antarmuka, dan proyek web."
+    />
+    <!-- Tambahkan og:url dan og:image setelah domain serta gambar pratinjau tersedia. -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Navigasi utama">
+        <a class="brand" href="index.html" aria-label="Sakhi, kembali ke Beranda">
+          <span class="brand-mark">SA</span>
+          <span class="brand-name">Sakhi<span>.</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="index.html" aria-current="page">Beranda</a>
+          <a href="proyek.html">Proyek</a>
+          <a class="nav-contact" href="kontak.html">Kontak <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="konten">
+      <section class="hero wrap section" id="beranda" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PORTOFOLIO PRIBADI</p>
+          <h1 id="hero-title">Halo, saya <span>Sakhi Alvin Syaputra.</span></h1>
+          <p class="hero-role">
+            Mahasiswa Informatika <span aria-hidden="true">·</span> Web Developer Pemula
+          </p>
+          <p class="hero-description">
+            Saya berfokus pada pengembangan web frontend dan desain antarmuka.
+            Saya senang membuat pengalaman web yang terasa jelas, rapi, dan mudah digunakan.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="proyek.html">Lihat proyek <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="kontak.html">Hubungi saya <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-line" aria-hidden="true"></span>
+            <span>HTML5 <span aria-hidden="true">/</span> CSS3 <span aria-hidden="true">/</span> JavaScript</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustrasi abstrak seputar desain web dan kode" role="img">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+              <b>portfolio.html</b>
+            </div>
+            <div class="window-content">
+              <span class="code-line code-muted">&lt;main&gt;</span>
+              <span class="code-line"><i>const</i> passion = <em>"web"</em>;</span>
+              <span class="code-line code-indent"><i>build</i>(ideas);</span>
+              <span class="code-line code-muted">&lt;/main&gt;</span>
+            </div>
+          </div>
+          <div class="art-sticker sticker-top">DESIGN<br />WITH CARE</div>
+          <div class="art-sticker sticker-bottom">BELAJAR<br />DAN MEMBUAT <span>✳</span></div>
+        </div>
+      </section>
+
+      <section class="about-section section" id="tentang" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <div>
+            <p class="eyebrow">01 / TENTANG SAYA</p>
+            <h2 id="about-title">Membangun web, satu ide <span>demi satu.</span></h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              Saya Sakhi Alvin Syaputra, mahasiswa Informatika sekaligus Web Developer Pemula.
+              Saya berfokus pada frontend dan desain antarmuka. Saat ini saya aktif mempelajari
+              dan mempraktikkan HTML5, CSS3 dengan Responsive Design, serta JavaScript dasar.
+            </p>
+            <div class="skill-list" aria-label="Fokus saya">
+              <span>HTML5</span>
+              <span>CSS3 · Responsive Design</span>
+              <span>JavaScript dasar · sedang dipelajari</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section wrap" id="proyek" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / PILIHAN KARYA</p>
+            <h2 id="projects-title">Ide yang jadi <span>karya.</span></h2>
+          </div>
+          <p class="section-intro">Eksperimen web untuk terus mengasah kemampuan frontend.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-music">
+            <div class="project-visual player-visual" aria-hidden="true">
+              <div class="player-card">
+                <div class="album-art"><span>♪</span></div>
+                <div class="player-lines"><i></i><i></i></div>
+                <div class="progress-track"><span></span></div>
+                <div class="player-controls"><span>‹</span><b>Ⅱ</b><span>›</span></div>
+              </div>
+              <span class="visual-number">01</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>MUSIC PLAYER</span><span>01</span></div>
+              <h3>Pemutar Musik Web Sederhana</h3>
+              <p class="project-description">
+                Pemutar audio berbasis browser dengan kontrol play, pause, next, previous, bilah progres durasi interaktif, dan playlist.
+              </p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>HTML5 Audio API</span></div>
+              <div class="project-footer">
+                <span class="status-badge"><span class="status-dot" aria-hidden="true"></span> Belum dipublikasikan</span>
+                <div class="project-resource-links">
+                  <span class="demo-placeholder">Demo menyusul</span>
+                  <a class="project-availability" href="https://github.com/sakhivin47" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-sketchpad">
+            <div class="project-visual sketchpad-visual" aria-hidden="true">
+              <div class="sketchpad-card">
+                <div class="sketchpad-toolbar">
+                  <span class="brush-active"></span><span></span><span></span><i></i>
+                </div>
+                <div class="sketchpad-canvas">
+                  <svg viewBox="0 0 220 130" role="presentation">
+                    <path d="M31 91c22-45 34-48 49-9s25 48 39 11 28-58 48-26 25 43 37 4" />
+                    <path class="sketch-stroke-blue" d="M44 38c17 18 29 18 44-1s28-16 39 6 24 21 42 3" />
+                  </svg>
+                </div>
+                <div class="sketchpad-footer"><span>CANVAS</span><span>↗ PNG</span></div>
+              </div>
+              <span class="visual-number">02</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>CREATIVE TOOL</span><span>02</span></div>
+              <h3>Papan Gambar Digital (Sketchpad)</h3>
+              <p class="project-description">
+                Kanvas untuk menggambar bebas di browser, memilih warna dan ukuran kuas, menghapus kanvas, lalu menyimpan gambar.
+              </p>
+              <div class="tag-list"><span>HTML5 Canvas</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-footer">
+                <span class="status-badge status-badge-mint"><span class="status-dot" aria-hidden="true"></span> Belum dipublikasikan</span>
+                <div class="project-resource-links">
+                  <span class="demo-placeholder">Demo menyusul</span>
+                  <a class="project-availability" href="https://github.com/sakhivin47" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="project-see-all">
+          <a class="button button-quiet" href="proyek.html">Lihat semua detail proyek <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section section wrap" id="kontak" aria-labelledby="contact-title">
+        <p class="eyebrow">03 / KONTAK</p>
+        <div class="contact-panel">
+          <div>
+            <h2 id="contact-title">Punya ide menarik?</h2>
+            <p>Saya terbuka untuk berdiskusi tentang web dan desain antarmuka.</p>
+          </div>
+          <a class="button button-primary" href="kontak.html">Buka halaman kontak <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <a class="footer-brand" href="index.html">Sakhi Alvin Syaputra <span>© <span id="year"></span></span></a>
+      <p>Dibuat dengan rasa ingin tahu dan secangkir kopi.</p>
+      <a class="back-top" href="#konten">Kembali ke atas ↑</a>
+    </footer>
+  </body>
+</html>
