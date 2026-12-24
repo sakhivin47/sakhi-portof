@@ -221,16 +221,13 @@ h2 {
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
   width: 36px;
   height: 36px;
-  place-items: center;
-  border: 1px solid rgba(194, 249, 112, 0.54);
+  flex: 0 0 36px;
+  border: 0;
   border-radius: 11px;
-  color: var(--accent);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  object-fit: cover;
 }
 
 .brand-name {
