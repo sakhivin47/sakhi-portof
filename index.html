@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="style.css?v=9" />
     <script src="script.js?v=5" defer></script>
   </head>
   <body>
@@ -113,18 +113,19 @@
         <div class="wrap about-grid">
           <div>
             <p class="eyebrow">01 / TENTANG SAYA</p>
-            <h2 id="about-title">Membangun web, satu ide <span>demi satu.</span></h2>
+            <h2 id="about-title" lang="en">Balanced by <span>rule.</span></h2>
           </div>
           <div class="about-copy">
             <p>
-              Saya Sakhi Alvin Syaputra, mahasiswa Informatika sekaligus Web Developer Pemula.
-              Saya berfokus pada frontend dan desain antarmuka. Saat ini saya aktif mempelajari
-              dan mempraktikkan HTML5, CSS3 dengan Responsive Design, serta JavaScript dasar.
+              Saya <strong>Sakhi Alvin Syaputra</strong>, mahasiswa Informatika dan <em>web developer</em> pemula yang tertarik pada persimpangan antara logika pemrograman dan estetika visual. Saya percaya antarmuka yang baik lahir dari kerapian struktur dan keputusan desain yang disengaja.
+            </p>
+            <p>
+              Oleh karena itu, fokus saya saat ini adalah memperdalam <strong>HTML5</strong>, <strong>CSS3 (<em>Responsive Design</em>)</strong>, dan <strong>JavaScript dasar</strong> secara bertahap—memastikan setiap baris kode yang saya tulis memiliki fungsi yang jelas dan tampilan yang proporsional.
             </p>
             <div class="skill-list" aria-label="Fokus saya">
-              <span>HTML5</span>
-              <span>CSS3 · Responsive Design</span>
-              <span>JavaScript dasar · sedang dipelajari</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
             </div>
           </div>
         </div>
@@ -136,7 +137,7 @@
             <p class="eyebrow">02 / PILIHAN KARYA</p>
             <h2 id="projects-title">Ide yang jadi <span>karya.</span></h2>
           </div>
-          <p class="section-intro">Eksperimen web untuk terus mengasah kemampuan frontend.</p>
+          <p class="section-intro">Eksperimen web untuk terus mengasah kemampuan frontend. Saya menjaga keseimbangan antara struktur HTML, responsivitas CSS, dan alur JavaScript.</p>
         </div>
 
         <div class="project-grid">
@@ -162,8 +163,8 @@
               <img class="project-preview-image" src="assets/kurstancy-preview.png" alt="Kurstancy.id menampilkan konversi dolar AS ke rupiah dan grafik tren kurs" loading="lazy" />
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>KONVERSI MATAUANG - Kurstancy.id</span><span>02</span></div>
-              <h3>Konversi Matauang Real-Time</h3>
+              <div class="project-meta"><span>KONVERSI MATA UANG - Kurstancy.id</span><span>02</span></div>
+              <h3>Konversi Mata Uang Real-Time</h3>
               <p class="project-description">
                 <strong>Kurstancy.id</strong> — Aplikasi konverter mata uang berbasis web yang berjalan langsung di browser tanpa memerlukan backend. Mendukung perhitungan nilai tukar <em>real-time</em> dari API publik, fitur tukar cepat antar mata uang (<em>swap</em>), konversi otomatis saat mengetik, serta penyimpanan riwayat lokal dan catatan tanggal pembaruan kurs.
               </p>
@@ -185,15 +186,26 @@
           <div>
             <h2 id="contact-title">Punya ide menarik?</h2>
             <p>Saya terbuka untuk berdiskusi tentang web dan desain antarmuka.</p>
+            <a class="button button-primary" href="kontak.html">Buka halaman kontak <span aria-hidden="true">↗</span></a>
           </div>
-          <a class="button button-primary" href="kontak.html">Buka halaman kontak <span aria-hidden="true">↗</span></a>
+          <div class="contact-icons">
+            <a class="contact-icon-link" href="https://www.instagram.com/youkouvin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @youkouvin" title="Instagram @youkouvin">
+              <img src="assets/instagram.svg" width="24" height="24" alt="" />
+            </a>
+            <a class="contact-icon-link" href="mailto:jackdnuga@gmail.com" aria-label="Email jackdnuga@gmail.com" title="Email jackdnuga@gmail.com">
+              <img src="assets/email.svg" width="24" height="24" alt="" />
+            </a>
+            <a class="contact-icon-link" href="https://github.com/sakhivin47" target="_blank" rel="noopener noreferrer" aria-label="GitHub sakhivin47" title="GitHub sakhivin47">
+              <img src="assets/github.svg" width="24" height="24" alt="" />
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer wrap">
       <a class="footer-brand" href="index.html">Sakhi Alvin Syaputra <span>© <span id="year"></span></span></a>
-      <p>Dibuat dengan rasa ingin tahu dan secangkir kopi.</p>
+      <p lang="en">Built with structure and intent.</p>
       <a class="back-top" href="#konten">Kembali ke atas ↑</a>
     </footer>
   </body>

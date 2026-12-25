@@ -720,7 +720,18 @@ h2 {
   font-size: 1.04rem;
 }
 
-.skill-list,
+.about-copy strong {
+  color: var(--text);
+}
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 540px;
+  text-align: center;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
@@ -736,7 +747,7 @@ h2 {
 }
 
 .skill-list span {
-  padding: 8px 14px;
+  padding: 8px 2px;
   font-size: 0.8rem;
 }
 
@@ -761,7 +772,8 @@ h2 {
 }
 
 .section-intro {
-  max-width: 280px;
+  max-width: 390px;
+  flex-basis: 42%;
   margin: 0 0 6px;
   color: var(--muted);
   font-size: 0.92rem;
@@ -1182,6 +1194,25 @@ h2 {
   font-size: clamp(2rem, 3.8vw, 3.1rem);
 }
 
+.contact-panel .button {
+  margin-top: 20px;
+}
+
+.contact-icons {
+  display: grid;
+  gap: 10px;
+}
+
+.contact-icon-link {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
 .contact-page-panel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
@@ -1209,13 +1240,14 @@ h2 {
 
 .contact-links {
   display: grid;
-  width: min(100%, 350px);
+  width: min(100%, 380px);
+  justify-self: end;
   gap: 9px;
 }
 
 .contact-link {
   display: grid;
-  grid-template-columns: 76px minmax(0, 1fr) 16px;
+  grid-template-columns: 24px minmax(0, 1fr) 16px;
   align-items: center;
   gap: 10px;
   padding: 11px 13px;
@@ -1226,12 +1258,14 @@ h2 {
   transition: border-color 160ms ease, background 160ms ease;
 }
 
+.contact-icon-link:hover,
 .contact-link:hover {
   border-color: var(--accent-border);
   background: var(--accent-soft);
 }
 
 .contact-link-label {
+  display: block;
   color: var(--muted);
   font-size: 0.7rem;
   font-weight: 700;
@@ -1239,10 +1273,10 @@ h2 {
   text-transform: uppercase;
 }
 
-.contact-link > span:nth-child(2) {
+.contact-details {
   overflow-wrap: anywhere;
   color: var(--text-secondary);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 .contact-link-arrow {
@@ -1482,13 +1516,15 @@ h2 {
 
   .contact-panel {
     min-height: 0;
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 24px;
+    gap: 14px;
+    padding: 24px 16px;
   }
 
   .contact-page-panel {
     display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
   }
 
   .contact-links {
