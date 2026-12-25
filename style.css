@@ -810,6 +810,12 @@ h2 {
     linear-gradient(135deg, #202a2a, #171d1d);
 }
 
+.project-visual.currency-preview {
+  height: auto;
+  aspect-ratio: 1894 / 991;
+  background: #faf9f6;
+}
+
 .player-visual-preview {
   height: auto;
   aspect-ratio: 1.99 / 1;
@@ -1024,7 +1030,8 @@ h2 {
   color: var(--mint);
 }
 
-.project-sketchpad .project-meta {
+.project-currency .project-meta {
+  gap: 12px;
   color: var(--blue);
 }
 
