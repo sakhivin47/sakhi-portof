@@ -1574,7 +1574,7 @@ h2 {
 .site-header .nav-backdrop {
   position: fixed;
   z-index: 40;
-  inset: 0;
+  inset: var(--header-height) 0 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -1597,12 +1597,12 @@ h2 {
 .site-header .nav-links {
   position: fixed;
   z-index: 41;
-  top: 0;
+  top: var(--header-height);
   right: 0;
   bottom: 0;
   display: flex;
   width: min(380px, 88vw);
-  max-height: 100dvh;
+  max-height: calc(100dvh - var(--header-height));
   flex-direction: column;
   align-items: stretch;
   gap: 0;
