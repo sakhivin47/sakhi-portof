@@ -806,6 +806,19 @@ h2 {
     linear-gradient(135deg, #202a2a, #171d1d);
 }
 
+.player-visual-preview {
+  height: auto;
+  aspect-ratio: 1.99 / 1;
+  background: #d5f4f8;
+}
+
+.project-preview-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .sketchpad-visual {
   background:
     radial-gradient(circle at 48% 52%, rgba(145, 184, 255, 0.17), transparent 42%),
