@@ -405,7 +405,7 @@ h2 {
   max-width: 90vw;
   inset: 0;
   margin: auto;
-  padding: 25px 22px 20px;
+  padding: 42px 22px 20px;
   overflow: visible;
   border: 1px solid var(--line);
   border-radius: var(--radius-xl);
@@ -414,7 +414,7 @@ h2 {
   text-align: center;
 }
 
-.profile-photo-dialog[open]::before {
+.profile-photo-dialog::backdrop {
   position: fixed;
   z-index: -1;
   inset: 0;
@@ -425,7 +425,7 @@ h2 {
 
 .profile-photo-dialog > img {
   display: block;
-  width: min(68vw, 320px);
+  width: min(68vw, 55dvh, 320px);
   aspect-ratio: 1;
   margin: 13px auto 16px;
   border: 2px solid var(--accent);

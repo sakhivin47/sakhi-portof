@@ -26,8 +26,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=6" />
-    <script src="script.js?v=4" defer></script>
+    <link rel="stylesheet" href="style.css?v=7" />
+    <script src="script.js?v=5" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten</a>
@@ -35,9 +35,9 @@
     <header class="site-header">
       <nav class="nav wrap" aria-label="Navigasi utama">
         <div class="brand">
-          <a class="brand-photo-button" href="favicon.svg" target="_blank" rel="noopener noreferrer" aria-label="Buka foto profil Sakhi di tab baru">
+          <button class="brand-photo-button" type="button" aria-haspopup="dialog" aria-label="Perbesar foto profil Sakhi">
             <img class="brand-mark" src="favicon.svg?v=2" alt="" aria-hidden="true" />
-          </a>
+          </button>
           <a class="brand-name" href="index.html">Sakhi Alvin Syaputra</a>
         </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu navigasi">
@@ -49,9 +49,9 @@
     <button class="nav-backdrop" type="button" aria-label="Tutup menu navigasi"></button>
     <aside class="nav-links" id="nav-links" aria-label="Menu situs" aria-hidden="true">
       <div class="drawer-profile">
-        <a class="drawer-profile-photo" href="favicon.svg" target="_blank" rel="noopener noreferrer" aria-label="Buka foto profil ukuran penuh">
+        <button class="drawer-profile-photo" type="button" aria-haspopup="dialog" aria-label="Perbesar foto profil Sakhi">
           <img src="favicon.svg?v=2" alt="Foto profil Sakhi Alvin Syaputra" />
-        </a>
+        </button>
         <div class="drawer-profile-text">
           <span class="drawer-profile-label">Profil</span>
           <a class="drawer-profile-name" href="index.html#tentang">Sakhi Alvin Syaputra</a>

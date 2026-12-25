@@ -49,3 +49,18 @@ if (menuToggle && navLinks) {
 }
 
 
+
+const photoDialog = document.createElement("dialog");
+photoDialog.className = "profile-photo-dialog";
+photoDialog.setAttribute("aria-label", "Foto profil Sakhi Alvin Syaputra");
+photoDialog.innerHTML = '<button type="button" class="dialog-close" aria-label="Tutup foto">×</button><img src="favicon.svg?v=2" alt="Sakhi Alvin Syaputra">';
+document.body.append(photoDialog);
+
+document.querySelectorAll(".brand-photo-button, .drawer-profile-photo").forEach((button) => {
+  button.addEventListener("click", () => photoDialog.showModal());
+});
+photoDialog.addEventListener("click", (event) => {
+  if (event.target === photoDialog || event.target.closest(".dialog-close")) {
+    photoDialog.close();
+  }
+});
