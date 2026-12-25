@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=5" />
+    <link rel="stylesheet" href="style.css?v=6" />
     <script src="script.js?v=4" defer></script>
   </head>
   <body>
@@ -44,26 +44,27 @@
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu navigasi">
           <span aria-hidden="true">⋮</span>
         </button>
-        <button class="nav-backdrop" type="button" aria-label="Tutup menu navigasi"></button>
-        <aside class="nav-links" id="nav-links" aria-label="Menu situs" aria-hidden="true">
-          <div class="drawer-profile">
-            <a class="drawer-profile-photo" href="favicon.svg" target="_blank" rel="noopener noreferrer" aria-label="Buka foto profil ukuran penuh">
-              <img src="favicon.svg?v=2" alt="Foto profil Sakhi Alvin Syaputra" />
-            </a>
-            <div class="drawer-profile-text">
-              <span class="drawer-profile-label">Profil</span>
-              <a class="drawer-profile-name" href="index.html#tentang">Sakhi Alvin Syaputra</a>
-              <span class="drawer-profile-role">Mahasiswa Informatika · Web Developer Pemula</span>
-            </div>
-          </div>
-          <div class="drawer-nav" aria-label="Navigasi halaman">
-            <a href="index.html" aria-current="page">Beranda</a>
-            <a href="proyek.html">Proyek</a>
-            <a href="kontak.html">Kontak</a>
-          </div>
-        </aside>
       </nav>
     </header>
+
+    <button class="nav-backdrop" type="button" aria-label="Tutup menu navigasi"></button>
+    <aside class="nav-links" id="nav-links" aria-label="Menu situs" aria-hidden="true">
+      <div class="drawer-profile">
+        <a class="drawer-profile-photo" href="favicon.svg" target="_blank" rel="noopener noreferrer" aria-label="Buka foto profil ukuran penuh">
+          <img src="favicon.svg?v=2" alt="Foto profil Sakhi Alvin Syaputra" />
+        </a>
+        <div class="drawer-profile-text">
+          <span class="drawer-profile-label">Profil</span>
+          <a class="drawer-profile-name" href="index.html#tentang">Sakhi Alvin Syaputra</a>
+          <span class="drawer-profile-role">Mahasiswa Informatika · Web Developer Pemula</span>
+        </div>
+      </div>
+      <div class="drawer-nav" aria-label="Navigasi halaman">
+        <a href="index.html" aria-current="page">Beranda</a>
+        <a href="proyek.html">Proyek</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </aside>
 
     <main id="konten">
       <section class="hero wrap section" id="beranda" aria-labelledby="hero-title">
