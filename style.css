@@ -1571,7 +1571,7 @@ h2 {
   transform: none !important;
 }
 
-.site-header .nav-backdrop {
+.nav-backdrop {
   position: fixed;
   z-index: 40;
   inset: var(--header-height) 0 0;
@@ -1588,13 +1588,13 @@ h2 {
   transition: opacity 200ms ease, visibility 200ms ease;
 }
 
-.site-header.is-menu-open .nav-backdrop {
+body.menu-open .nav-backdrop {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
 }
 
-.site-header .nav-links {
+.nav-links {
   position: fixed;
   z-index: 41;
   top: var(--header-height);
@@ -1617,7 +1617,7 @@ h2 {
   transition: transform 220ms ease, visibility 220ms ease;
 }
 
-.site-header .nav-links.is-open {
+.nav-links.is-open {
   transform: translateX(0);
   visibility: visible;
   pointer-events: auto;
@@ -1732,7 +1732,7 @@ body.menu-open {
     gap: 9px;
   }
 
-  .site-header .nav-links {
+  .nav-links {
     padding-inline: 20px;
   }
 }
